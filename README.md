@@ -55,7 +55,6 @@ Advanced analytics and reporting
 Campus-wide deployment
 
 **Team Members**
-Ameer Shaik
 R. Shiva
 Amear shaik
 Sridhar
